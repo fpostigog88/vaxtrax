@@ -105,3 +105,5 @@ MIT License — see [LICENSE](LICENSE)
 ---
 
 Built with ❤️ for pets everywhere.
+
+Built by [Felipe Postigo](https://www.felipepostigo.com)
